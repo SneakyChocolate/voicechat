@@ -1,0 +1,12 @@
+[package]
+name = "voicechat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.42", features = ["full"] }
+cpal = "0.15"
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+crossbeam-channel = "0.5"
+parking_lot = "0.12"
